@@ -1,0 +1,15 @@
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\bin\Debug\net8.0\lab1_zad4.exe
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\bin\Debug\net8.0\lab1_zad4.deps.json
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\bin\Debug\net8.0\lab1_zad4.runtimeconfig.json
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\bin\Debug\net8.0\lab1_zad4.dll
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\bin\Debug\net8.0\lab1_zad4.pdb
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.AssemblyInfoInputs.cache
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.AssemblyInfo.cs
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.csproj.CoreCompileInputs.cache
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.sourcelink.json
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.dll
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\refint\lab1_zad4.dll
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.pdb
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\lab1_zad4.genruntimeconfig.cache
+C:\Users\pajak\source\repos\lab1_zad4\lab1_zad4\obj\Debug\net8.0\ref\lab1_zad4.dll
